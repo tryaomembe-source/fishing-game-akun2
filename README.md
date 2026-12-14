@@ -2,7 +2,7 @@
 
 [![make.fun bounty](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
 [![rank](https://make.fun/badge/best-fishing-game-20261213-1200/tryaomembe-source/fishing-game-akun2/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
-[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/tryaomembe-source/fishing-game-akun2/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
 
 One lantern-lit day on a glass-clear cove where you can **see the fish under
 the surface** — and read which species is circling your bobber before it bites.
